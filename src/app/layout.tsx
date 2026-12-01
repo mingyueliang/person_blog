@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
   title: "Tech Navigator — 我的技术栈",
@@ -13,7 +14,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="zh-CN">
-      <body className="bg-bg-dark text-slate-200 antialiased">{children}</body>
+      <body className="bg-bg-dark text-slate-200 antialiased pt-16">
+        <Navbar />
+        {children}
+      </body>
     </html>
   );
 }
