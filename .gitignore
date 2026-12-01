@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.DS_Store
+*.log
+.env
+.env.local
+.env*.local
+dist
+build
+coverage
+prisma/dev.db
+prisma/dev.db-journal
+build.sh
+run.sh
+scripts/init-neon.sh
+tmp/
